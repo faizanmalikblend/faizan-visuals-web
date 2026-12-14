@@ -114,7 +114,7 @@ export const PROJECTS: PortfolioProject[] = [
     duration: "10:52",
     imageUrl: "/images/Screenshot 2026-12-10 185748.png",
     imageAlt: "Filmmaker desk with cinema lens and storyboard sketches",
-    videoUrl: "https://youtu.be/EjN4yCZiHA4?si=5AuipRCfDJr6dQpi",
+    videoUrl: "https://youtu.be/EjN4yCZiHA4?si=qgcTj203DxdgOBaC",
     description:
       "An entertaining transformation video featuring creative editing, smooth transitions, engaging sound effects, and eye-catching visuals to make the concept more exciting.",
     notes: "Essay Structure • Bespoke Motion Graphics • Balanced Dialogue Mix",

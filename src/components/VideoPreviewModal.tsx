@@ -8,7 +8,13 @@ interface VideoPreviewModalProps {
   onClose: () => void;
   onBookSimilar: (project: PortfolioProject) => void;
 }
-
+function getYouTubeEmbedUrl(url?: string): string | null {
+  if (!url) return null;
+  const match = url.match(
+    /(?:youtube\.com\/(?:watch\?v=|embed\/|shorts\/)|youtu\.be\/)([a-zA-Z0-9_-]{11})/
+  );
+  return match ? https://www.youtube.com/embed/${match[1]} : null;
+}
 function formatTimecode(seconds: number): string {
   if (!Number.isFinite(seconds) || seconds < 0) return "00:00";
   const mins = Math.floor(seconds / 60);
@@ -57,7 +63,21 @@ function VideoPlayer({ project }: { project: PortfolioProject }) {
 
   const progressPercent =
     duration > 0 ? Math.min(100, (currentTime / duration) * 100) : 0;
+const embedUrl = getYouTubeEmbedUrl(project.videoUrl);
 
+  if (embedUrl) {
+    return (
+      <div className="relative aspect-video w-full overflow-hidden rounded-md bg-dark-background border border-dark-outline-variant group">
+        <iframe
+          src={embedUrl}
+          title={project.title || "YouTube Video Preview"}
+          className="w-full h-full"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowFullScreen
+        />
+      </div>
+    );
+  }
   return (
     <div className="relative aspect-video w-full overflow-hidden rounded-md bg-dark-background border border-dark-outline-variant group">
       <video
