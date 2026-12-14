@@ -13,7 +13,7 @@ function getYouTubeEmbedUrl(url?: string): string | null {
   const match = url.match(
     /(?:youtube\.com\/(?:watch\?v=|embed\/|shorts\/)|youtu\.be\/)([a-zA-Z0-9_-]{11})/
   );
-  return match ? https://www.youtube.com/embed/${match[1]} : null;
+  return match ? 'https://www.youtube.com/embed/${match[1]}' : null;
 }
 function formatTimecode(seconds: number): string {
   if (!Number.isFinite(seconds) || seconds < 0) return "00:00";
