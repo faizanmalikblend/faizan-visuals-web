@@ -78,7 +78,7 @@ export const PROJECTS: PortfolioProject[] = [
     duration: "15:04",
     imageUrl: "/images/maxresdefault.jpg",
     imageAlt: "Founder documentary interview in architectural studio",
-    videoUrl: "/videos/vidssave.com I Tried India’s Richest Experiences 😨 720P.mp4",
+    videoUrl: "/videos/lelulalu.mp4",
     description:
       "An engaging YouTube video edit featuring a creator exploring and experiencing luxurious, rich-people activities.Focused on smooth transitions, dynamic cuts, engaging pacing, sound effects, and storytelling to keep viewers entertained and hooked throughout the video.",
     notes: "Pacing & Retention Cut • Custom Foley & Room Tone • Filmic Rec.709 Grade",
@@ -114,7 +114,7 @@ export const PROJECTS: PortfolioProject[] = [
     duration: "10:52",
     imageUrl: "/images/Screenshot 2026-12-10 185748.png",
     imageAlt: "Filmmaker desk with cinema lens and storyboard sketches",
-    videoUrl: "/videos/vidssave.com Turning Chocolate to iphone in 7 Hours😨 720P.mp4",
+    videoUrl: "https://youtu.be/EjN4yCZiHA4?si=5AuipRCfDJr6dQpi",
     description:
       "An entertaining transformation video featuring creative editing, smooth transitions, engaging sound effects, and eye-catching visuals to make the concept more exciting.",
     notes: "Essay Structure • Bespoke Motion Graphics • Balanced Dialogue Mix",
